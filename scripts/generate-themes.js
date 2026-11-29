@@ -45,9 +45,6 @@ const DERIVED = {
 
 const CARBON_THEMES = { white, g10, g90, g100 };
 
-const carbonVersion = (await import("@carbon/themes/package.json", { with: { type: "json" } }))
-  .default.version;
-
 /** Converts a camelCase Carbon key to its --cds-* CSS variable name. */
 function toCdsVar(carbonKey) {
   const kebab = carbonKey
@@ -73,7 +70,7 @@ const tokensOutput = `/**
  * AUTO-GENERATED — do not edit by hand.
  * Re-generate by running: npm run generate:themes
  *
- * Source: @carbon/themes ${carbonVersion}
+ * Source: @carbon/themes (version pinned in package.json)
  */
 export const THEMES = ${JSON.stringify(themes, null, 2)};
 `;
@@ -115,7 +112,7 @@ const stylesContentOutput = `/**
  * AUTO-GENERATED — do not edit by hand.
  * Re-generate by running: npm run generate:themes
  *
- * Source: @carbon/themes ${carbonVersion}
+ * Source: @carbon/themes (version pinned in package.json)
  */
 export const STYLES_CONTENT = ${JSON.stringify(cssContent)};
 `;
