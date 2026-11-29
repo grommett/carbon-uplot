@@ -2,7 +2,7 @@
  * AUTO-GENERATED — do not edit by hand.
  * Re-generate by running: npm run generate:themes
  *
- * Source: @carbon/themes 11.71.0
+ * Source: @carbon/themes 11.84.0
  */
 export const THEMES = {
   "white": {

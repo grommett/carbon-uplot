@@ -40,6 +40,7 @@
   },
   "scripts": {
     "build": "npm run generate:themes && rollup -c",
+    "prepublishOnly": "npm run build",
     "generate:themes": "node scripts/generate-themes.js",
     "dev": "npm run generate:themes && (rollup -c --watch & eleventy --serve --port 3131)",
     "test": "npm run build && (npx serve . --listen 3132 & sleep 1 && open http://localhost:3132/src/index.test.html http://localhost:3132/src/react.test.html http://localhost:3132/src/web-components.test.html)",
